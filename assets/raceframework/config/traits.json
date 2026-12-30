@@ -5,9 +5,13 @@
     "attributes": {
       "crushingDamageFactor": -0.5,
       "bluntDamageFactor": -0.2,
+      "playerHeadDamageFactor": -0.15,
+      "playerNeckDamageFactor": -0.15,
       "armorWalkSpeedAffectedness": -0.85,
       "warmthBonus": 4,
       "frostDamageFactor": -0.5,
+      "fireDamageFactor": -0.5,
+      "poisonDamageFactor": -0.3,
       "slowtox:overintoxicationDamageMult": 0.5,
       "slowtox:tolerance": 3.0,
       "dv-maxBrightness": 0.20,
@@ -16,7 +20,8 @@
       "dv-exposureLag": 1,
       "dv-exposureMultiplier": 0.1,
       "dv-desaturationThreshold": 0.5,
-      "maxSaturationFactor": 0.3
+      "maxSaturationFactor": 0.3,
+      "crossbowsProficiency": 0.25
     }
   },
   {
@@ -28,7 +33,6 @@
       "sprintSpeed": -0.2,
       "animalSeekingRange": 0.2,
       "bowDrawingStrength": -0.3,
-      "healingeffectivness": -0.2,
       "gravityDamageFactor": 0.10,
       "heatDamageFactor": 0.6,
       "dv-rampTime": 100,
@@ -49,6 +53,8 @@
       "wildCropDropRate": 0.3,
       "walkspeed": 0.08,
       "bowDrawingStrength": 0.25,
+      "bowsProficiency": 0.15,
+      "steadyAim": 0.2,
       "rangedWeaponsAcc": 0.35,
       "animalSeekingRange": -0.6,
       "animalHarvestingTime": 0.4,
@@ -64,7 +70,7 @@
     "type": "negative",
     "attributes": {
       "miningSpeedMul": -0.35,
-      "oreDropRate": -0.2,
+      "crossbowsProficiency": -0.25,
       "armorWalkSpeedAffectedness": 0.8,
       "maxSaturationFactor": -0.3,
       "warmthBonus": -4
@@ -92,8 +98,7 @@
       "dv-adaptationLossTime": 15,
       "dv-exposureLag": 15,
       "dv-exposureMultiplier": 1.4,
-      "rangedWeaponsAcc": -0.25,
-      "saturationLossFactor": 0.4
+      "rangedWeaponsAcc": -0.25
     }
   },
   {
@@ -101,8 +106,9 @@
     "type": "positive",
     "attributes": {
       "wildCropDropRate": 0.6,
-      "forageDropRate": 1.35,
+      "forageDropRate": 0.25,
       "walkspeed": 0.10,
+      "backwardSpeed": 0.30,
       "vesselContentsDropRate": 0.20,
       "wholeVesselLootChance": 0.12,
       "rustyGearDropRate": 0.15,
@@ -110,8 +116,8 @@
       "animalLootDropRate": 0.20,
       "sneakSpeed": 0.40,
       "darknessWalkSpeed": 0.30,
-      "poisonDamageFactor": -0.50,
-      "animalSeekingRange": -0.85,
+      "poisonDamageFactor": -0.90,
+      "animalSeekingRange": -0.20,
       "dv-rampTime": 3,
       "dv-rampTargetPercent": 90,
       "dv-adaptationTime": 20,
@@ -168,6 +174,66 @@
       "gravityDamageFactor": 5.3,
       "saturationLossFactor": 4.31,
       "animalSeekingRange": 0.5
+    }
+  },
+  {
+    "code": "rf-amphitari-positive",
+    "type": "positive",
+    "attributes": {
+      "swimSpeed": 0.4,
+      "jumpHeightMul": 0.9,
+      "fallDamageFactor": -0.5,
+      "fallDamageThreshold": 1.286,
+      "suffocationDamageFactor": -0.7,
+      "HoD:ThirstRateMul": 0.5,
+      "dv-maxBrightness": 0.2,
+      "dv-adaptationLossTime": 75,
+      "dv-maxDesaturation": 0.55,
+      "dv-exposureLag": 1,
+      "dv-exposureMultiplier": 0.1,
+      "dv-desaturationThreshold": 0.5
+    }
+  },
+  {
+    "code": "rf-amphitari-negative",
+    "type": "negative",
+    "attributes": {
+      "walkspeed": -0.1,
+      "maxhealthExtraPoints": -2.25,
+      "saturationLossFactor": 0.2,
+      "maxSaturationFactor": -0.25,
+      "warmthBonus": -6,
+      "frostDamageFactor": 0.8,
+      "dv-rampTime": 100,
+      "dv-rampTargetPercent": 50,
+      "dv-adaptationTime": 150
+    }
+  },
+  {
+    "code": "rf-halfling-positive",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "rf-halfling-negative",
+    "type": "negative",
+    "attributes": {
+      "saturationLossFactor": 0.2,
+      "maxhealthExtraPoints": -3
+    }
+  },
+  {
+    "code": "rf-gnome-positive",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "rf-gnome-negative",
+    "type": "negative",
+    "attributes": {
+      "maxhealthExtraPoints": -5,
+      "miningSpeedMul": -0.4,
+      "genericmodifierdamage": -0.3
     }
   }
 ]

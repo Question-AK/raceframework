@@ -1,0 +1,86 @@
+[
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/AvailableClasses",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "commoner", "hunter", "malefactor", "clockmaker", "blackguard", "tailor" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "addmerge",
+    "path": "/amphitari/ExtraTraits",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "rf-amphitari-positive", "rf-amphitari-negative" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/ModelSizeFactor",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.54
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/GuiModelScale",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.54
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "add",
+    "path": "/amphitari/StepHeight",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.6
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/ScaleColliderWithSizeHorizontally",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": false
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/ScaleColliderWithSizeVertically",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": false
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/CollisionBox",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 0.5, 1.25 ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "replace",
+    "path": "/amphitari/EyeHeight",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 1.05
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "add",
+    "path": "/amphitari/MinEyeHeight",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 1.05
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "add",
+    "path": "/amphitari/MaxEyeHeight",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 1.05
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/amphitari-char.json",
+    "op": "add",
+    "path": "/amphitari/SneakEyeHeightMultiplier",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.76
+  }
+]

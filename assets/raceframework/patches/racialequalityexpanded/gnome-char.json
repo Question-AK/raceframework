@@ -1,0 +1,58 @@
+[
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "add",
+    "path": "/gnome/Enabled",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": true
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/AvailableClasses",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "commoner", "hunter", "malefactor", "clockmaker", "blackguard", "tailor" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "addmerge",
+    "path": "/gnome/ExtraTraits",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "rf-gnome-positive", "rf-gnome-negative" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/ModelSizeFactor",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.65
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/GuiModelScale",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.65
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/SizeRange",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 0.385, 1.0 ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "add",
+    "path": "/gnome/MaxCollisionBox",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 10, 10 ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "add",
+    "path": "/gnome/MinCollisionBox",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 0.40, 0 ]
+  }
+]

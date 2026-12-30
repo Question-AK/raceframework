@@ -21,6 +21,22 @@
     "file": "racialequality:config/customplayermodels/ork-char.json",
     "op": "add",
     "path": "/ork/MaxCollisionBox",
-    "value": [ 0.940, 2.694 ]
+    "value": [ 0.940, 2.95 ]
+  },
+  {
+    "file": "racialequality:config/customplayermodels/ork-char.json",
+    "op": "add",
+    "path": "/ork/AnimationsMetaData",
+    "value": [
+      { "code": "walk", "animation": "walk", "blendMode": "Average", "mulWithWalkSpeed": true, "animationSpeed": 1.0, "triggeredBy": { "onControls": ["Move"], "matchExact": true } },
+      { "code": "walk-fp", "animation": "walk-fp", "blendMode": "Average", "mulWithWalkSpeed": true, "animationSpeed": 1.0 },
+      { "code": "sprint", "animation": "sprint", "animationSpeed": 0.46, "mulWithWalkSpeed": true, "triggeredBy": { "onControls": ["Move", "SprintMode"], "matchExact": true }, "blendMode": "Average",
+        "elementWeight": { "UpperFootR": 2, "UpperFootL": 2, "LowerFootR": 2, "LowerFootL": 2, "UpperArmR": 2, "LowerArmR": 2, "UpperArmL": 2, "LowerArmL": 2 } },
+      { "code": "sprint-fp", "animation": "sprint-fp", "animationSpeed": 0.46, "mulWithWalkSpeed": true, "blendMode": "Average",
+        "elementWeight": { "UpperFootR": 2, "UpperFootL": 2, "LowerFootR": 2, "LowerFootL": 2, "UpperArmR": 2, "LowerArmR": 2, "UpperArmL": 2, "LowerArmL": 2 },
+        "elementBlendMode": { "UpperFootR": "Average", "UpperFootL": "Average", "LowerFootR": "Average", "LowerFootL": "Average", "UpperArmR": "AddAverage", "LowerArmR": "AddAverage", "UpperArmL": "AddAverage", "LowerArmL": "AddAverage" } },
+      { "code": "sneakwalk", "animation": "sneakwalk", "animationSpeed": 2.31, "weight": 2, "mulWithWalkSpeed": true, "triggeredBy": { "onControls": ["Move", "SneakMode"], "matchExact": true }, "blendMode": "Average" },
+      { "code": "sneakwalk-fp", "animation": "sneakwalk-fp", "animationSpeed": 2.31, "weight": 2, "mulWithWalkSpeed": true, "blendMode": "Average" }
+    ]
   }
 ]

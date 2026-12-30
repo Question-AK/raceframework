@@ -1,0 +1,37 @@
+[
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/hobbit-char.json",
+    "op": "add",
+    "path": "/hobbit/Enabled",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": true
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/hobbit-char.json",
+    "op": "replace",
+    "path": "/hobbit/AvailableClasses",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "commoner", "hunter", "malefactor", "clockmaker", "blackguard", "tailor" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/hobbit-char.json",
+    "op": "addmerge",
+    "path": "/hobbit/ExtraTraits",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ "rf-halfling-positive", "rf-halfling-negative" ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/hobbit-char.json",
+    "op": "replace",
+    "path": "/hobbit/ModelSizeFactor",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.70
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/hobbit-char.json",
+    "op": "replace",
+    "path": "/hobbit/GuiModelScale",
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.70
+  }
+]

@@ -1,0 +1,35 @@
+// Swap-in set for the locked 0.30 size: replace the ModelSizeFactor, GuiModelScale, SizeRange and MaxCollisionBox ops in gnome-char.json with these four and drop each "enabled": false (the game loads every file under patches/, so they stay off here).
+[
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/ModelSizeFactor",
+    "enabled": false,
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.30
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/GuiModelScale",
+    "enabled": false,
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": 0.30
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "replace",
+    "path": "/gnome/SizeRange",
+    "enabled": false,
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 0.95, 1.05 ]
+  },
+  {
+    "file": "racialequalityexpanded:config/customplayermodels/gnome-char.json",
+    "op": "add",
+    "path": "/gnome/MaxCollisionBox",
+    "enabled": false,
+    "dependsOn": [{ "modid": "racialequalityexpanded" }],
+    "value": [ 10, 0.45 ]
+  }
+]
